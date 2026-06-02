@@ -9,7 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.10.3",
     "@supabase/supabase-js": "^2.106.2",
+    "@telegram-apps/init-data-node": "^2.0.10",
     "@telegram-apps/sdk": "^3.11.8",
     "framer-motion": "^12.40.0",
     "lucide-react": "^1.17.0",
